@@ -1,0 +1,8 @@
+/* slide 100 */
+body { font-family: sans-serif; margin: 30px; }
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+th { background: #0a7ab8; color: white; }
+th, td { padding: 8px; text-align: center; }
+button { height: 30px; border: 0; cursor: pointer; font-weight: bold; }
+.btn-add { background: green; color: white; }
+.btn-actualiser { background: black; color: white; }

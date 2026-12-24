@@ -1,0 +1,23 @@
+<!-- Réponse HTML renvoyée au navigateur (cours ch8, slide 12) -->
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Données</title>
+</head>
+<body>
+    <h1>Contenu de Persons (Exo 1)</h1>
+    <table border="1">
+        <tr><th>No</th><th>Nom</th><th>Prenom</th><th>Points</th></tr>
+        <!-- Boucle qui affiche les données (cours ch8, slide 11) -->
+        {% for p in persons %}
+        <tr>
+            <td>{{ p.id }}</td>
+            <td>{{ p.nom }}</td>
+            <td>{{ p.prenom }}</td>
+            <td>{{ p.points }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

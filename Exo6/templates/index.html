@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestion Persons</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+</head>
+<body>
+    <!-- Formulaire d'ajout SANS balise form : pas de rechargement [Cours ch8, slides 23-25] -->
+    <div id="form_container">
+        Nom: <input type="text" id="form_nom">
+        Prenom: <input type="text" id="form_prenom">
+        Points: <input type="number" id="form_points">
+        <button class="btn-add" onclick="doNewData()">Ajouter</button>
+        <!-- Evénement onclick qui lance la logique AJAX [Cours ch8, slide 71] -->
+        <button class="btn-actualiser" onclick="actualiser()">Actualiser</button>
+    </div>
+
+    <!-- Formulaire d'édition, caché par défaut (TP8, slide 76) -->
+    <div id="form_edit_container" hidden>
+        id: <input type="text" id="form_edit_id" readonly>
+        Nom: <input type="text" id="form_edit_nom">
+        Prenom: <input type="text" id="form_edit_prenom">
+        Points: <input type="number" id="form_edit_points">
+        <button class="btn-add" onclick="doEditData()">Edit</button>
+        <button class="btn-actualiser" onclick="annulerEdit()">Annuler</button>
+    </div>
+
+    <!-- Seul le contenu du tableau sera mis à jour [Cours ch8, slides 32-34] -->
+    <table border="1">
+        <tr>
+            <th>N°</th><th>Nom</th><th>Prénom</th><th>Points</th><th>Select</th><th>Edit</th>
+        </tr>
+    </table>
+    <p id="p2">0 ligne(s)</p>
+    <p id="p3">Total point(s)= 0</p>
+    <!-- Boutons avec événement onclick [Cours ch8, slide 71] -->
+    <button class="btn-del" onclick="deleteRow()">Supprimer</button>
+    <button class="btn-console" onclick="consoleTableau()">Console Tableau</button>
+
+    <script src="{{url_for('static', filename='script.js')}}"></script>
+</body>
+</html>
